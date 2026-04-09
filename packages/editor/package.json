@@ -56,7 +56,7 @@
     "dedent": "1.7.1",
     "fuse.js": "^7.1.0",
     "html2canvas-pro": "^1.6.7",
-    "lodash": "^4.17.23",
+    "lodash": "^4.18.1",
     "lowlight": "^3.3.0",
     "lucide-react": "^0.575.0",
     "motion": "^12.34.3",
