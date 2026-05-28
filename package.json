@@ -30,7 +30,7 @@
     "@turbo/gen": "^2.8.11",
     "@types/node": "^25.3.2",
     "tsup": "^8.5.1",
-    "turbo": "^2.8.11",
+    "turbo": "^2.9.14",
     "typescript": "^5.9.3",
     "ultracite": "^7.2.4",
     "vercel-seo-audit": "^2.4.0"
